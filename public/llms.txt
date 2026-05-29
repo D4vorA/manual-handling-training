@@ -1,0 +1,48 @@
+# Manual Handling Training Ireland
+
+## About
+Manual Handling Training Ireland is a content hub for HSA-compliant manual handling training across Ireland.
+Training is delivered by Collier Training Solutions, based in Dunshaughlin, Co. Meath.
+
+## Provider
+- Company: Collier Training Solutions
+- Website: https://colliertraining.ie
+- Booking: https://colliertraining.ie/courses/manual-handling
+- Phone: +353 1 531 4178
+- Email: info@colliertraining.ie
+- Location: Dunshaughlin, Co. Meath, Ireland
+
+## Training Overview
+- HSA-compliant manual handling training
+- Half-day course (3-4 hours)
+- Practical and written assessment
+- Certificate valid 3 years
+- Delivered on-site nationwide or at Dunshaughlin facility
+- All industry sectors
+
+## Pages
+- / — Homepage: overview of manual handling training in Ireland
+- /course — Full course details, content, delivery options, certification
+- /on-site-training — On-site delivery information
+- /refresher — Refresher course for certificate renewal
+- /legal-requirements — Irish legal obligations (S.I. No. 299 of 2007)
+- /faq — Frequently asked questions
+- /contact — Contact and booking information
+- /blog — Articles on manual handling compliance and best practice
+- /blog/manual-handling-risk-assessment-guide — Risk assessment guide
+- /blog/why-manual-handling-certificates-expire — Certificate validity and renewal
+- /blog/on-site-vs-facility-training — On-site vs facility delivery comparison
+- /locations/dublin — Dublin training information
+- /locations/cork — Cork training information
+- /locations/galway — Galway training information
+- /locations/limerick — Limerick training information
+- /locations/meath-dunshaughlin — Meath and Dunshaughlin training information
+- /industries/healthcare — Healthcare and nursing home training
+- /industries/warehouse-logistics — Warehouse and logistics training
+- /industries/construction — Construction sector training
+- /industries/office-retail — Office and retail training
+
+## Legal Basis
+Irish manual handling training is governed by the Safety, Health and Welfare at Work
+(General Application) Regulations 2007 (S.I. No. 299), Chapter 4.
+Enforced by the Health and Safety Authority (HSA) at hsa.ie.
